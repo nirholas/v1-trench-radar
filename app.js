@@ -3,7 +3,7 @@ const source=document.querySelector('#source'),output=document.querySelector('#o
 const example="cluster=mainnet-beta\nversion=1\nminBytes=1233\nwindow=60m\nincludeFailed=false";source.value=example;
 const encoder=new TextEncoder();const hex=value=>Array.from(encoder.encode(value),byte=>byte.toString(16).padStart(2,'0')).join('');
 async function digest(value){const hash=await crypto.subtle.digest('SHA-256',encoder.encode(value));return Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('');}
-function fields(value){return Object.fromEntries(value.split(/\n+/).map(line=>line.split(/[:=]/,2).map(x=>x.trim())).filter(pair=>pair.length===2));}
+function fields(value){return Object.fromEntries(value.split(/\n+/).map(line=>{const at=line.search(/[:=]/);return at<0?[]:[line.slice(0,at).trim(),line.slice(at+1).trim()]}).filter(pair=>pair.length===2));}
 async function artifact(value){const hash=await digest(value);const base={protocol:'txv1-labs/1',product:PRODUCT.slug,type:PRODUCT.kind,createdAt:new Date().toISOString(),contentHash:'sha256:'+hash};
 if(PRODUCT.kind==='art')return {...base,render:'svg-or-data-uri',content:value};
 if(PRODUCT.kind==='agent')return {...base,agent:fields(value),owner:'wallet-signature-required'};

@@ -2,7 +2,7 @@
   "slug": "v1-trench-radar",
   "name": "V1 Trench Radar",
   "kind": "trend",
-  "description": "Define filters for new meme launches that use atomic v1 creation patterns.",
+  "description": "Static browser tool that packages key=value filter criteria for new Solana meme launches into a SHA-256 hashed JSON payload and measures it against the 4,096-byte transaction v1 limit.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

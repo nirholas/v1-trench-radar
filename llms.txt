@@ -1,18 +1,15 @@
 # v1-trench-radar
 
-> Define filters for new meme launches that use atomic v1 creation patterns.
+> Static browser tool that packages key=value filter criteria for new Solana meme launches into a SHA-256 hashed JSON payload and measures it against the 4,096-byte transaction v1 limit.
 
 v1-trench-radar is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#transaction-v1-rules)
-- [License](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#license)
+- [What it does](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/v1-trench-radar/blob/HEAD/README.md#faq)
 - [AGENTS.md](https://github.com/nirholas/v1-trench-radar/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/v1-trench-radar/blob/HEAD/llms-full.txt): the README inlined
 
@@ -21,6 +18,6 @@ v1-trench-radar is an open-source repository by nirholas, part of the three.ws e
 - [Source](https://github.com/nirholas/v1-trench-radar)
 - [Issues](https://github.com/nirholas/v1-trench-radar/issues)
 - [Discussions](https://github.com/nirholas/v1-trench-radar/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/v1-trench-radar/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

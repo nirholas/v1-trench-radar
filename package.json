@@ -1,6 +1,26 @@
 {
   "name": "v1-trench-radar",
   "version": "0.1.0",
+  "description": "Static browser tool that packages key=value filter criteria for new Solana meme launches into a SHA-256 hashed JSON payload and measures it against the 4,096-byte transaction v1 limit.",
+  "keywords": [
+    "solana",
+    "solana-transactions",
+    "transaction-v1",
+    "memecoin",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/v1-trench-radar/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/v1-trench-radar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/v1-trench-radar/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

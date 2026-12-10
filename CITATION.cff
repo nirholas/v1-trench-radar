@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "v1-trench-radar"
-abstract: "Define filters for new meme launches that use atomic v1 creation patterns."
+abstract: "Static browser tool that packages key=value filter criteria for new Solana meme launches into a SHA-256 hashed JSON payload and measures it against the 4,096-byte transaction v1 limit."
 repository-code: "https://github.com/nirholas/v1-trench-radar"
-url: "https://three.ws"
+url: "https://nirholas.github.io/v1-trench-radar/"
 authors:
   - name: three.ws
     website: "https://three.ws"

@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Define filters for new meme launches that use atomic v1 creation patterns.
+Package the filter criteria for new meme launches (for example `window`, `minBytes`, `includeFailed`) into a hashed JSON payload and show how it sizes against the 4,096-byte Solana transaction v1 limit. The tool does not evaluate the filters; a separate indexer or sender would.
 
 ## User flow
 

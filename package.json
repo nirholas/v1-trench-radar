@@ -30,6 +30,6 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
-    "wrangler": "4.174.0"
+    "wrangler": "4.177.0"
   }
 }
